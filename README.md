@@ -115,17 +115,6 @@ After downloading the `datasets` and `results` folders, run the following comman
 
 Or you can visit the webpage https://odt-main.readthedocs.io/en/latest/ to watch the tutorial.
 
-## Citation
-
-```bibtex
-@article{wang2025odt,
-  title     = {Spatiotemporal foundation model-guided organismal digital twin
-               for regeneration-regulatory gene discovery in planarians},
-  author    = {Wang, Wendi and ...},
-  journal   = {...},
-  year      = {2025}
-}
-```
 
 ---
 
